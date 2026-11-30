@@ -9,13 +9,13 @@ The enhanced card combines the main KPI, monthly revenue trend, highest and lowe
 ## 🔄 Before vs. After
 
 ### Previous Version
-
+images/Before Card Visual Trend Chart with Max & MIn2.png
 The original card displayed the key performance indicator, monthly trend line, and YoY growth.
 
 ### Enhanced Version
 
 The updated card introduces additional visual improvements:
-
+images/After Card Visual Trend Chart with Max & Min.png
 - **Dynamic High & Low Identification:** Highlights the highest and lowest monthly revenue points on the trend line.
 - **Conditional Highlighting:** Green represents the highest point, while red identifies the lowest point.
 - **Cleaner Trend Presentation:** Displays month names only for the highest and lowest revenue points, reducing unnecessary visual clutter.
@@ -24,10 +24,10 @@ The updated card introduces additional visual improvements:
 ## 🖼️ Visual Comparison
 
 ### Previous Card
-![Previous Card](Images/Card_Before.png)
+![Previous Card](images/Before Card Visual Trend Chart with Max & MIn2.png)
 
 ### Enhanced Card
-![Enhanced Card](Images/Card_After.png)
+![Enhanced Card](images/After Card Visual Trend Chart with Max & Min.png)
 
 ## 🎯 Business Objective
 
