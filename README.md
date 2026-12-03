@@ -56,5 +56,15 @@ This enhancement reflects an iterative approach to dashboard design, focusing on
 
 ---
 
+## 📬 Connect with Me
+
+**Asif Hossain Nasir**  
+Data Analyst | Power BI | SQL | Analytics
+
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/asif-hossain-nasir/)
+- **Email:** [asifnasir606@gmail.com](mailto:asifnasir606@gmail.com)
+
+---
+
 **Project:** Power BI Card Visual Enhancement  
 **Update:** November 2025
