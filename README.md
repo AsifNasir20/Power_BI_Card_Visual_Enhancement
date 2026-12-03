@@ -1,8 +1,8 @@
-# Power BI Card Visual | November 2025 Update
+# Power BI Card Visual | November 2026 Update
 
 ## 📊 Overview
 
-This project showcases an enhancement to the Power BI Card visual introduced in the November 2025 update. The objective was to make the KPI card more insightful by highlighting important monthly revenue movements while maintaining a clean and easy-to-understand presentation.
+This project showcases an enhancement to the Power BI Card visual introduced in the November 2026 update. The objective was to make the KPI card more insightful by highlighting important monthly revenue movements while maintaining a clean and easy-to-understand presentation.
 
 The enhanced card combines the main KPI, monthly revenue trend, highest and lowest revenue points, and Year-over-Year (YoY) growth in a single visual.
 
